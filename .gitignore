@@ -19,3 +19,6 @@ Thumbs.db
 
 # Config (user-specific)
 pomodoro_settings.json
+
+# Temp files
+$null
